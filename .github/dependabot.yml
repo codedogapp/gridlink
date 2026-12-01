@@ -14,7 +14,6 @@ updates:
 
   - package-ecosystem: maven
     directory: "/"
-    open-pull-requests-limit: 10
     multi-ecosystem-group: all-dependencies
     patterns: [ "*" ]
     ignore:
